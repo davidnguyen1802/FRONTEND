@@ -1,0 +1,252 @@
+<div class="admin-layout">
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="sidebar-header">
+      <h2 class="sidebar-title">Admin Panel</h2>
+      <p class="sidebar-subtitle">Hotel Booking System</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a class="nav-item" routerLink="/admin" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+        <i class="fas fa-home"></i>
+        <span>Tổng quan</span>
+      </a>
+      <a class="nav-item" routerLink="/admin/properties" routerLinkActive="active">
+        <i class="fas fa-building"></i>
+        <span>Properties</span>
+      </a>
+      <a class="nav-item" routerLink="/admin/users" routerLinkActive="active">
+        <i class="fas fa-users"></i>
+        <span>Users</span>
+      </a>
+      <a class="nav-item active" routerLink="/admin/hosts" routerLinkActive="active">
+        <i class="fas fa-user-tie"></i>
+        <span>Hosts</span>
+      </a>
+      <a class="nav-item" routerLink="/admin/promotions" routerLinkActive="active">
+        <i class="fas fa-ticket-alt"></i>
+        <span>Promotions</span>
+      </a>
+      <a class="nav-item" routerLink="/admin/assign-promotions" routerLinkActive="active">
+        <i class="fas fa-gift"></i>
+        <span>Assign Promotions</span>
+      </a>
+    </nav>
+
+    <button class="back-to-bookings-btn" (click)="goBackToBookings()">
+      <i class="fas fa-home"></i>
+      <span>Back to Bookings</span>
+    </button>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="admin-content">
+    <div class="hosts-container">
+      <!-- Header -->
+      <div class="header-section">
+        <h2>Hosts Management</h2>
+        
+        <!-- Search Bar -->
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input 
+            type="text" 
+            placeholder="Search hosts..."
+            [(ngModel)]="searchQuery"
+            (input)="onSearch()"
+          />
+        </div>
+      </div>
+
+      <!-- Filter and Sort Controls -->
+      <div class="controls-section">
+        <!-- Status Filter -->
+        <div class="filter-group">
+          <label class="filter-label">
+            <i class="fas fa-filter"></i>
+            Filter:
+          </label>
+          <div class="filter-buttons">
+            <button 
+              [class.active]="selectedStatusFilter === 'All'"
+              (click)="setStatusFilter('All')"
+              class="filter-btn all-btn">
+              All
+            </button>
+            <button 
+              [class.active]="selectedStatusFilter === 'Active'"
+              (click)="setStatusFilter('Active')"
+              class="filter-btn active-btn">
+              Active
+            </button>
+            <button 
+              [class.active]="selectedStatusFilter === 'Inactive'"
+              (click)="setStatusFilter('Inactive')"
+              class="filter-btn inactive-btn">
+              Inactive
+            </button>
+          </div>
+        </div>
+
+        <!-- Sort Options -->
+        <div class="sort-group">
+          <label class="sort-label">
+            <i class="fas fa-sort-amount-down"></i>
+            Sort by:
+          </label>
+          <div class="sort-buttons">
+            <button 
+              [class.active]="selectedSortBy === 'revenue'"
+              (click)="setSortBy('revenue')"
+              class="sort-btn">
+              Revenue
+              <span class="sort-arrow" *ngIf="selectedSortBy === 'revenue'">
+                {{ getSortArrowIcon() }}
+              </span>
+            </button>
+            <button 
+              [class.active]="selectedSortBy === 'properties'"
+              (click)="setSortBy('properties')"
+              class="sort-btn">
+              Properties
+              <span class="sort-arrow" *ngIf="selectedSortBy === 'properties'">
+                {{ getSortArrowIcon() }}
+              </span>
+            </button>
+            <button 
+              [class.active]="selectedSortBy === 'name'"
+              (click)="setSortBy('name')"
+              class="sort-btn">
+              Name
+              <span class="sort-arrow" *ngIf="selectedSortBy === 'name'">
+                {{ getSortArrowIcon() }}
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Loading Indicator -->
+      <div class="loading-container" *ngIf="isLoading">
+        <div class="spinner"></div>
+        <p>Loading hosts...</p>
+      </div>
+
+      <!-- Hosts Table -->
+      <div class="table-container" *ngIf="!isLoading">
+        <table class="hosts-table">
+          <thead>
+            <tr>
+              <th>Host</th>
+              <th>Contact</th>
+              <th>Properties</th>
+              <th>Total Bookings</th>
+              <th>Revenue</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let host of filteredHosts" class="host-row">
+              <!-- Host Info -->
+              <td class="host-info">
+                <div class="host-name">{{ host.fullName }}</div>
+                <div class="host-joined">Joined {{ formatDate(host.joinedDate) }}</div>
+              </td>
+
+              <!-- Contact -->
+              <td class="host-contact">
+                <div class="contact-email">{{ host.email }}</div>
+                <div class="contact-phone">{{ host.phone }}</div>
+              </td>
+
+              <!-- Properties -->
+              <td class="host-properties">
+                <span class="property-count">{{ host.propertiesCount }}</span>
+              </td>
+
+              <!-- Total Bookings -->
+              <td class="host-bookings">
+                <span class="booking-count">{{ host.totalBookings }}</span>
+              </td>
+
+              <!-- Revenue -->
+              <td class="host-revenue">
+                <span class="revenue-amount">{{ formatCurrency(host.totalRevenue) }}</span>
+              </td>
+
+              <!-- Status -->
+              <td class="host-status">
+                <span class="status-badge" [ngClass]="getStatusClass(host.status)">
+                  {{ host.status.toLowerCase() }}
+                </span>
+              </td>
+
+              <!-- Actions -->
+              <td class="host-actions">
+                <div class="action-dropdown">
+                  <button 
+                    class="action-btn" 
+                    (click)="toggleDropdown(host.hostId, $event)">
+                    <i class="fas fa-ellipsis-v"></i>
+                  </button>
+                  
+                  <!-- Dropdown Menu -->
+                  <div class="dropdown-menu" *ngIf="openDropdownId === host.hostId">
+                    <!-- Suspend (if ACTIVE) -->
+                    <button 
+                      *ngIf="host.status === 'ACTIVE'"
+                      class="dropdown-item suspend"
+                      (click)="suspendHost(host.hostId, host.fullName, $event)">
+                      <i class="fas fa-ban"></i>
+                      <span>Suspend Account</span>
+                    </button>
+                    
+                    <!-- Unsuspend (if INACTIVE) -->
+                    <button 
+                      *ngIf="host.status === 'INACTIVE'"
+                      class="dropdown-item unsuspend"
+                      (click)="unsuspendHost(host.hostId, host.fullName, $event)">
+                      <i class="fas fa-check-circle"></i>
+                      <span>Unsuspend Account</span>
+                    </button>
+                  </div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Empty State -->
+        <div class="empty-state" *ngIf="filteredHosts.length === 0">
+          <i class="fas fa-user-tie"></i>
+          <p>No hosts found</p>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination-section" *ngIf="!isLoading && totalPages > 1">
+        <button 
+          class="pagination-btn"
+          [disabled]="currentPage === 0"
+          (click)="goToPage(currentPage - 1)">
+          <i class="fas fa-chevron-left"></i>
+          Previous
+        </button>
+        
+        <div class="pagination-info">
+          Page {{ currentPage + 1 }} of {{ totalPages }}
+          <span class="total-items">({{ totalElements }} hosts)</span>
+        </div>
+        
+        <button 
+          class="pagination-btn"
+          [disabled]="currentPage === totalPages - 1"
+          (click)="goToPage(currentPage + 1)">
+          Next
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </main>
+</div>

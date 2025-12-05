@@ -1,0 +1,1056 @@
+ [webpack-dev-server] Server started: Hot Module Replacement disabled, Live Reloading enabled, Progress disabled, Overlay enabled.
+ Angular is running in development mode.
+ 🛒 Cart Service initialized
+ 🛒 Cart key: cart:21
+ 🛒 Cart initialized as empty
+ ✅ Using BroadcastChannel for cross-tab sync
+ ✅ BroadcastChannel initialized
+ 🎯 Header Component initialized
+ 🔐 Auth ready state changed in header: false
+ =======================================
+ 🔐 SILENT AUTH - Attempting silent login...
+    Timestamp: 2025-11-05T04:08:28.237Z
+ =======================================
+ ✅ Access Token found in storage - already authenticated
+    Skipping refresh attempt
+ =======================================
+ 🔐 AuthStateService.notifyLogin() CALLED
+    Timestamp: 2025-11-05T04:08:28.239Z
+    Previous state: false
+    Broadcast to tabs: false
+    Stack trace: Error
+    at AuthStateService.notifyLogin (http://localhost:4200/main.js:24418:36)
+    at SilentAuthService.attemptSilentLogin (http://localhost:4200/main.js:27385:29)
+    at HeaderComponent.ngOnInit (http://localhost:4200/main.js:9463:28)
+    at callHookInternal (http://localhost:4200/vendor.js:24694:10)
+    at callHook (http://localhost:4200/vendor.js:24718:7)
+    at callHooks (http://localhost:4200/vendor.js:24678:9)
+    at executeInitAndCheckHooks (http://localhost:4200/vendor.js:24632:5)
+    at selectIndexInternal (http://localhost:4200/vendor.js:32291:9)
+    at Module.ɵɵadvance (http://localhost:4200/vendor.js:32275:3)
+    at LoginComponent_Template (http://localhost:4200/main.js:11748:66)
+ =======================================
+ 🔐 Auth ready state changed in header: true
+ ✅ User logged in - updating UI
+ ✅ Login state set to TRUE
+ ✅ Auth ready state set to TRUE
+ ⏭️ Skipping broadcast (silent auth)
+ ✅ Auth state notified - user is authenticated
+ =======================================
+ 🔐 SILENT AUTH RESULT: AUTHENTICATED
+    Setting isLoggedIn to: true
+ =======================================
+ ✅ User authenticated - loading profile...
+ =======================================
+ 📥 LOADING USER PROFILE FOR HEADER
+    Method: Decode JWT (NO API CALL)
+    Timestamp: 2025-11-05T04:08:28.244Z
+ =======================================
+ 🔍 Decoding JWT token...
+ ✅ SUCCESS: JWT decoded in 0.50ms
+ 📦 Decoded user info from JWT:
+    userId: 21
+    username: ThanhNCT
+    role: GUEST
+    email: thanh.nguyen422005@gmail.com
+ 🔍 Mapping to UserResponse format...
+ ✅ UserResponse mapped
+ 🔍 Setting avatar URL...
+ ✅ Avatar URL set: http://localhost:8080/files/avatar_user_21.jpg
+ =======================================
+ ✅ HEADER PROFILE LOADED SUCCESSFULLY
+ 👤 USER INFO:
+    id: 21
+    username: ThanhNCT
+    role: GUEST
+    avatarUrl: http://localhost:8080/files/avatar_user_21.jpg
+ =======================================
+ ✅ isLoadingAuth set to false - UI should update now
+ ✅ Change detection triggered manually
+ 🎯 Setting active nav item: 0, navigating to: /
+ 🔵 API Call: GET /property/top7
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔵 API Call: GET /property/top4/type/2
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔵 API Call: GET /property/top4/type/0
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔵 API Call: GET /property/top4/type/1
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🎯 Header Component initialized
+ 🔐 Auth ready state changed in header: true
+ ✅ User logged in - updating UI
+ =======================================
+ 🔐 SILENT AUTH - Attempting silent login...
+    Timestamp: 2025-11-05T04:10:44.853Z
+ =======================================
+ ✅ Access Token found in storage - already authenticated
+    Skipping refresh attempt
+ =======================================
+ 🔐 AuthStateService.notifyLogin() CALLED
+    Timestamp: 2025-11-05T04:10:44.853Z
+    Previous state: true
+    Broadcast to tabs: false
+    Stack trace: Error
+    at AuthStateService.notifyLogin (http://localhost:4200/main.js:24418:36)
+    at SilentAuthService.attemptSilentLogin (http://localhost:4200/main.js:27385:29)
+    at HeaderComponent.ngOnInit (http://localhost:4200/main.js:9463:28)
+    at callHookInternal (http://localhost:4200/vendor.js:24694:10)
+    at callHook (http://localhost:4200/vendor.js:24718:7)
+    at callHooks (http://localhost:4200/vendor.js:24678:9)
+    at executeInitAndCheckHooks (http://localhost:4200/vendor.js:24632:5)
+    at selectIndexInternal (http://localhost:4200/vendor.js:32291:9)
+    at Module.ɵɵadvance (http://localhost:4200/vendor.js:32275:3)
+    at HomeComponent_Template (http://localhost:4200/main.js:10305:66)
+ =======================================
+ 🔐 Auth ready state changed in header: true
+ ✅ User logged in - updating UI
+ 🔐 Auth ready state changed in header: true
+ ✅ User logged in - updating UI
+ ✅ Login state set to TRUE
+ ✅ Auth ready state set to TRUE
+ ⏭️ Skipping broadcast (silent auth)
+ ✅ Auth state notified - user is authenticated
+ =======================================
+ 🔐 SILENT AUTH RESULT: AUTHENTICATED
+    Setting isLoggedIn to: true
+ =======================================
+ ✅ User authenticated - loading profile...
+ =======================================
+ 📥 LOADING USER PROFILE FOR HEADER
+    Method: Decode JWT (NO API CALL)
+    Timestamp: 2025-11-05T04:10:44.853Z
+ =======================================
+ 🔍 Decoding JWT token...
+ ✅ SUCCESS: JWT decoded in 0.20ms
+ 📦 Decoded user info from JWT:
+    userId: 21
+    username: ThanhNCT
+    role: GUEST
+    email: thanh.nguyen422005@gmail.com
+ 🔍 Mapping to UserResponse format...
+ ✅ UserResponse mapped
+ 🔍 Setting avatar URL...
+ ✅ Avatar URL set: http://localhost:8080/files/avatar_user_21.jpg
+ =======================================
+ ✅ HEADER PROFILE LOADED SUCCESSFULLY
+ 👤 USER INFO:
+    id: 21
+    username: ThanhNCT
+    role: GUEST
+    avatarUrl: http://localhost:8080/files/avatar_user_21.jpg
+ =======================================
+ ✅ isLoadingAuth set to false - UI should update now
+ ✅ Change detection triggered manually
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 3
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/3/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 20
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.20ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/20/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 13
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/13/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 33
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/33/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 14
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.20ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/14/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 18
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/18/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 38
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.00ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/38/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 21
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/21/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 44
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/44/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 43
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/43/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 12
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/12/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 46
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/46/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 3
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/3/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 14
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/14/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 18
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/18/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 38
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.10ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/38/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 44
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.20ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/44/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 13
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.20ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/13/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 PROPERTY-CARD: Checking login status for property ID: 20
+    Has token: true
+    isLoggedIn: true
+ 🔍 Decoding JWT to get userId...
+ ✅ User ID decoded in 0.20ms: 21
+ 🔍 Checking if property is favorite...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/20/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ ❤️ Favorite check for property 20: Object
+ ❤️ Favorite check for property 13: Object
+ ❤️ Favorite check for property 14: Object
+ ❤️ Favorite check for property 33: Object
+ ❤️ Favorite check for property 3: Object
+ ❤️ Favorite check for property 18: Object
+ ❤️ Favorite check for property 44: Object
+ ❤️ Favorite check for property 38: Object
+ ❤️ Favorite check for property 21: Object
+ ❤️ Favorite check for property 43: Object
+ ❤️ Favorite check for property 12: Object
+ ❤️ Favorite check for property 46: Object
+ ❤️ Favorite check for property 3: Object
+ ❤️ Favorite check for property 14: Object
+ ❤️ Favorite check for property 44: Object
+ ❤️ Favorite check for property 18: Object
+ ❤️ Favorite check for property 38: Object
+ ❤️ Favorite check for property 13: Object
+ ❤️ Favorite check for property 20: Object
+ 🔵 [DETAIL-PROPERTY] Loading property detail, ID: 44
+ 🔵 API Call: GET /property/44
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/44/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/44/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🎯 Header Component initialized
+ 🔐 Auth ready state changed in header: true
+ ✅ User logged in - updating UI
+ =======================================
+ 🔐 SILENT AUTH - Attempting silent login...
+    Timestamp: 2025-11-05T04:10:48.947Z
+ =======================================
+ ✅ Access Token found in storage - already authenticated
+    Skipping refresh attempt
+ =======================================
+ 🔐 AuthStateService.notifyLogin() CALLED
+    Timestamp: 2025-11-05T04:10:48.947Z
+    Previous state: true
+    Broadcast to tabs: false
+    Stack trace: Error
+    at AuthStateService.notifyLogin (http://localhost:4200/main.js:24418:36)
+    at SilentAuthService.attemptSilentLogin (http://localhost:4200/main.js:27385:29)
+    at HeaderComponent.ngOnInit (http://localhost:4200/main.js:9463:28)
+    at callHookInternal (http://localhost:4200/vendor.js:24694:10)
+    at callHook (http://localhost:4200/vendor.js:24718:7)
+    at callHooks (http://localhost:4200/vendor.js:24678:9)
+    at executeInitAndCheckHooks (http://localhost:4200/vendor.js:24632:5)
+    at selectIndexInternal (http://localhost:4200/vendor.js:32291:9)
+    at Module.ɵɵadvance (http://localhost:4200/vendor.js:32275:3)
+    at DetailPropertyComponent_Template (http://localhost:4200/main.js:8429:66)
+ =======================================
+ 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/44/check
+    Authorization: Handled by TokenInterceptor
+ 🔍 TokenService.isTokenExpired() called
+    Result: false
+    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+ 🔐 Auth ready state changed in header: true
+ ✅ User logged in - updating UI
+ 🔐 Auth ready state changed in header: true
+ ✅ User logged in - updating UI
+ 🔐 Auth ready state changed in header: true
+ ✅ User logged in - updating UI
+ ✅ Login state set to TRUE
+ ✅ Auth ready state set to TRUE
+ ⏭️ Skipping broadcast (silent auth)
+ ✅ Auth state notified - user is authenticated
+ =======================================
+ 🔐 SILENT AUTH RESULT: AUTHENTICATED
+    Setting isLoggedIn to: true
+ =======================================
+ ✅ User authenticated - loading profile...
+ =======================================
+ 📥 LOADING USER PROFILE FOR HEADER
+    Method: Decode JWT (NO API CALL)
+    Timestamp: 2025-11-05T04:10:48.948Z
+ =======================================
+ 🔍 Decoding JWT token...
+ ✅ SUCCESS: JWT decoded in 0.10ms
+ 📦 Decoded user info from JWT:
+    userId: 21
+    username: ThanhNCT
+    role: GUEST
+    email: thanh.nguyen422005@gmail.com
+ 🔍 Mapping to UserResponse format...
+ ✅ UserResponse mapped
+ 🔍 Setting avatar URL...
+ ✅ Avatar URL set: http://localhost:8080/files/avatar_user_21.jpg
+ =======================================
+ ✅ HEADER PROFILE LOADED SUCCESSFULLY
+ 👤 USER INFO:
+    id: 21
+    username: ThanhNCT
+    role: GUEST
+    avatarUrl: http://localhost:8080/files/avatar_user_21.jpg
+ =======================================
+ ✅ isLoadingAuth set to false - UI should update now
+ ✅ Change detection triggered manually
+ 🔵 Check favorite status response: Object
+ ✅ [DETAIL-PROPERTY] Property loaded successfully: Object
+ 🖼️ [DETAIL-PROPERTY] Images array: Array(5)
+ 📸 [DETAIL-PROPERTY] First image URL: /files/homestay_image_131.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔵 Check favorite status response: Object
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔵 Check favorite status response: Object
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+ 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+ ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+ 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+detail-property.component.ts:227 🔍 [DETAIL-PROPERTY] getCurrentImage() called, current index: 0
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [0]: /files/homestay_image_131.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_131.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [1]: /files/homestay_image_146.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_146.jpg
+detail-property.component.ts:210 🖼️ [DETAIL-PROPERTY] Getting image [2]: /files/homestay_image_188.jpg
+detail-property.component.ts:219 ✅ [DETAIL-PROPERTY] Generated URL: http://localhost:8080/files/homestay_image_188.jpg
+property.service.ts:141 🔵 API Call: GET /property/44
+promotion.service.ts:137 =======================================
+promotion.service.ts:138 🎫 PROMOTION SERVICE - Getting my promotions
+promotion.service.ts:139    User ID: 21
+promotion.service.ts:140    URL: http://localhost:8080/promotions/21
+promotion.service.ts:141    Params: Object
+promotion.service.ts:142    Timestamp: 2025-11-05T04:10:53.490Z
+promotion.service.ts:143 =======================================
+token.service.ts:277 🔍 TokenService.isTokenExpired() called
+token.service.ts:284    Result: false
+token.service.ts:285    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+header.component.ts:36 🎯 Header Component initialized
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+silent-auth.service.ts:32 =======================================
+silent-auth.service.ts:33 🔐 SILENT AUTH - Attempting silent login...
+silent-auth.service.ts:34    Timestamp: 2025-11-05T04:10:53.491Z
+silent-auth.service.ts:35 =======================================
+silent-auth.service.ts:41 ✅ Access Token found in storage - already authenticated
+silent-auth.service.ts:42    Skipping refresh attempt
+auth-state.service.ts:60 =======================================
+auth-state.service.ts:61 🔐 AuthStateService.notifyLogin() CALLED
+auth-state.service.ts:62    Timestamp: 2025-11-05T04:10:53.491Z
+auth-state.service.ts:63    Previous state: true
+auth-state.service.ts:64    Broadcast to tabs: false
+auth-state.service.ts:65    Stack trace: Error
+    at AuthStateService.notifyLogin (http://localhost:4200/main.js:24418:36)
+    at SilentAuthService.attemptSilentLogin (http://localhost:4200/main.js:27385:29)
+    at HeaderComponent.ngOnInit (http://localhost:4200/main.js:9463:28)
+    at callHookInternal (http://localhost:4200/vendor.js:24694:10)
+    at callHook (http://localhost:4200/vendor.js:24718:7)
+    at callHooks (http://localhost:4200/vendor.js:24678:9)
+    at executeInitAndCheckHooks (http://localhost:4200/vendor.js:24632:5)
+    at selectIndexInternal (http://localhost:4200/vendor.js:32291:9)
+    at Module.ɵɵadvance (http://localhost:4200/vendor.js:32275:3)
+    at BookingComponent_Template (http://localhost:4200/main.js:6686:66)
+auth-state.service.ts:66 =======================================
+user.service.ts:294 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/44/check
+user.service.ts:295    Authorization: Handled by TokenInterceptor
+token.service.ts:277 🔍 TokenService.isTokenExpired() called
+token.service.ts:284    Result: false
+token.service.ts:285    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+auth-state.service.ts:69 ✅ Login state set to TRUE
+auth-state.service.ts:70 ✅ Auth ready state set to TRUE
+auth-state.service.ts:77 ⏭️ Skipping broadcast (silent auth)
+silent-auth.service.ts:48 ✅ Auth state notified - user is authenticated
+header.component.ts:67 =======================================
+header.component.ts:68 🔐 SILENT AUTH RESULT: AUTHENTICATED
+header.component.ts:69    Setting isLoggedIn to: true
+header.component.ts:70 =======================================
+header.component.ts:75 ✅ User authenticated - loading profile...
+header.component.ts:133 =======================================
+header.component.ts:134 📥 LOADING USER PROFILE FOR HEADER
+header.component.ts:135    Method: Decode JWT (NO API CALL)
+header.component.ts:136    Timestamp: 2025-11-05T04:10:53.492Z
+header.component.ts:137 =======================================
+header.component.ts:140 🔍 Decoding JWT token...
+header.component.ts:157 ✅ SUCCESS: JWT decoded in 0.10ms
+header.component.ts:158 📦 Decoded user info from JWT:
+header.component.ts:159    userId: 21
+header.component.ts:160    username: ThanhNCT
+header.component.ts:161    role: GUEST
+header.component.ts:162    email: thanh.nguyen422005@gmail.com
+header.component.ts:165 🔍 Mapping to UserResponse format...
+header.component.ts:174 ✅ UserResponse mapped
+header.component.ts:177 🔍 Setting avatar URL...
+header.component.ts:179 ✅ Avatar URL set: http://localhost:8080/files/avatar_user_21.jpg
+header.component.ts:181 =======================================
+header.component.ts:182 ✅ HEADER PROFILE LOADED SUCCESSFULLY
+header.component.ts:183 👤 USER INFO:
+header.component.ts:184    id: 21
+header.component.ts:185    username: ThanhNCT
+header.component.ts:186    role: GUEST
+header.component.ts:187    avatarUrl: http://localhost:8080/files/avatar_user_21.jpg
+header.component.ts:188 =======================================
+header.component.ts:191 ✅ isLoadingAuth set to false - UI should update now
+header.component.ts:195 ✅ Change detection triggered manually
+detail-property.component.ts:131 🔵 Check favorite status response: Object
+booking.component.ts:211 ✅ Property loaded: Object
+promotion.service.ts:147 ✅ PROMOTION SERVICE - My promotions loaded
+promotion.service.ts:148    Response code: 200
+promotion.service.ts:149    Response data: Object
+promotion.service.ts:152    Total promotions: 3
+promotion.service.ts:153    Current page: NaN / 1
+promotion.service.ts:159    - Active: 3
+promotion.service.ts:160    - Inactive/Expired: 0
+promotion.service.ts:161    - Used: 2
+promotion.service.ts:167 =======================================
+booking.component.ts:482 ✅ Loaded 1 active promotions
+booking.service.ts:259 🔵 API Call: GET /bookings/check-availability?propertyId=44
+token.service.ts:277 🔍 TokenService.isTokenExpired() called
+token.service.ts:284    Result: false
+token.service.ts:285    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+booking.component.ts:387 📦 Storing booking data: Object
+booking.service.ts:36 💾 Booking data stored for promotion selection: Object
+promotion.service.ts:137 =======================================
+promotion.service.ts:138 🎫 PROMOTION SERVICE - Getting my promotions
+promotion.service.ts:139    User ID: 21
+promotion.service.ts:140    URL: http://localhost:8080/promotions/21
+promotion.service.ts:141    Params: Object
+promotion.service.ts:142    Timestamp: 2025-11-05T04:10:54.857Z
+promotion.service.ts:143 =======================================
+token.service.ts:277 🔍 TokenService.isTokenExpired() called
+token.service.ts:284    Result: false
+token.service.ts:285    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+promotion.service.ts:147 ✅ PROMOTION SERVICE - My promotions loaded
+promotion.service.ts:148    Response code: 200
+promotion.service.ts:149    Response data: Object
+promotion.service.ts:152    Total promotions: 3
+promotion.service.ts:153    Current page: NaN / 1
+promotion.service.ts:159    - Active: 3
+promotion.service.ts:160    - Inactive/Expired: 0
+promotion.service.ts:161    - Used: 2
+promotion.service.ts:167 =======================================
+promotion-selection.component.ts:212 🔍 Starting promotion validation...
+promotion-selection.component.ts:213    Token exists: true
+promotion-selection.component.ts:214    Promotion ID: 20
+promotion-selection.component.ts:215    Property ID: 44
+promotion-selection.component.ts:216    Original Amount: 1450000
+promotion.service.ts:206 =======================================
+promotion.service.ts:207 🎟️ PROMOTION SERVICE - Validating promotion for booking
+promotion.service.ts:208    Promotion ID: 20
+promotion.service.ts:209    Property ID: 44
+promotion.service.ts:210    Original Amount: 1450000
+promotion.service.ts:211    URL: http://localhost:8080/promotions/validate
+promotion.service.ts:212    🔑 Token exists: true
+promotion.service.ts:213    👤 User ID: 21
+promotion.service.ts:215    🔑 Token preview: eyJhbGciOiJIUzI1NiJ9...
+token.service.ts:277 🔍 TokenService.isTokenExpired() called
+token.service.ts:284    Result: false
+token.service.ts:285    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+promotion.service.ts:216    ⏰ Token expired: false
+promotion.service.ts:218    Timestamp: 2025-11-05T04:10:55.466Z
+promotion.service.ts:219 =======================================
+token.service.ts:277 🔍 TokenService.isTokenExpired() called
+token.service.ts:284    Result: false
+token.service.ts:285    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+auth-state.service.ts:155 🔄 Auth State: Refreshing = true
+token.interceptor.ts:456 🔄 Starting token refresh...
+user.service.ts:73 =======================================
+user.service.ts:74 🔵 API Call: POST /auth/refresh
+user.service.ts:75    Purpose: Get new Access Token
+user.service.ts:76    With Credentials: true (sends HttpOnly cookie)
+user.service.ts:77    Timestamp: 2025-11-05T04:10:55.488Z
+user.service.ts:78 =======================================
+device-id.interceptor.ts:124 📤 Auth request with device ID: Object
+token.interceptor.ts:460 📥 REFRESH TOKEN RESPONSE RECEIVED:
+token.interceptor.ts:461    Full response: Object
+token.interceptor.ts:462    response.status: OK
+token.interceptor.ts:463    response.message: Token refreshed
+token.interceptor.ts:464    response.data type: string
+token.interceptor.ts:465    response.data preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+auth-state.service.ts:155 🔄 Auth State: Refreshing = false
+token.interceptor.ts:475 ✅ Token refreshed successfully
+token.interceptor.ts:476    New token length: 285
+token.interceptor.ts:477    New token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+token.service.ts:101 ✅ TokenService.setToken() - Valid JWT format
+token.service.ts:102    Token length: 285
+token.service.ts:103    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+token.service.ts:122 ✅ Token saved to sessionStorage (Remember Me = OFF)
+token.interceptor.ts:483 ✅ New token saved to storage
+auth-state.service.ts:175 🔄 Auth State: Token refreshed
+token.interceptor.ts:495 🔄 Retrying original request with new token
+token.interceptor.ts:496    Original URL: http://localhost:8080/promotions/validate
+token.interceptor.ts:497    Original method: GET
+token.interceptor.ts:498    New token length: 285
+token.interceptor.ts:503 📤 RETRY Request headers (NOT logout!):
+token.interceptor.ts:504    URL: http://localhost:8080/promotions/validate
+token.interceptor.ts:505    Method: GET
+token.interceptor.ts:506    Authorization: ✅ Present
+token.interceptor.ts:507    X-Device-Id: ❌ Missing
+token.interceptor.ts:508    Content-Type: not set
+token.interceptor.ts:514 ✅ Retry request sent successfully
+token.interceptor.ts:515    URL: http://localhost:8080/promotions/validate
+auth-state.service.ts:155 🔄 Auth State: Refreshing = false
+token.service.ts:277 🔍 TokenService.isTokenExpired() called
+token.service.ts:284    Result: false
+token.service.ts:285    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+header.component.ts:36 🎯 Header Component initialized
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+silent-auth.service.ts:32 =======================================
+silent-auth.service.ts:33 🔐 SILENT AUTH - Attempting silent login...
+silent-auth.service.ts:34    Timestamp: 2025-11-05T04:11:03.661Z
+silent-auth.service.ts:35 =======================================
+silent-auth.service.ts:41 ✅ Access Token found in storage - already authenticated
+silent-auth.service.ts:42    Skipping refresh attempt
+auth-state.service.ts:60 =======================================
+auth-state.service.ts:61 🔐 AuthStateService.notifyLogin() CALLED
+auth-state.service.ts:62    Timestamp: 2025-11-05T04:11:03.662Z
+auth-state.service.ts:63    Previous state: true
+auth-state.service.ts:64    Broadcast to tabs: false
+auth-state.service.ts:65    Stack trace: Error
+    at AuthStateService.notifyLogin (http://localhost:4200/main.js:24418:36)
+    at SilentAuthService.attemptSilentLogin (http://localhost:4200/main.js:27385:29)
+    at HeaderComponent.ngOnInit (http://localhost:4200/main.js:9463:28)
+    at callHookInternal (http://localhost:4200/vendor.js:24694:10)
+    at callHook (http://localhost:4200/vendor.js:24718:7)
+    at callHooks (http://localhost:4200/vendor.js:24678:9)
+    at executeInitAndCheckHooks (http://localhost:4200/vendor.js:24632:5)
+    at selectIndexInternal (http://localhost:4200/vendor.js:32291:9)
+    at Module.ɵɵadvance (http://localhost:4200/vendor.js:32275:3)
+    at LoginComponent_Template (http://localhost:4200/main.js:11748:66)
+auth-state.service.ts:66 =======================================
+user.service.ts:294 🔵 API Call: GET http://localhost:8080/user/favorites/21/property/44/check
+user.service.ts:295    Authorization: Handled by TokenInterceptor
+token.service.ts:277 🔍 TokenService.isTokenExpired() called
+token.service.ts:284    Result: false
+token.service.ts:285    Token preview: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiR1VFU1QiLCJ1c2VyS...
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+header.component.ts:40 🔐 Auth ready state changed in header: true
+header.component.ts:43 ✅ User logged in - updating UI
+auth-state.service.ts:69 ✅ Login state set to TRUE
+auth-state.service.ts:70 ✅ Auth ready state set to TRUE
+auth-state.service.ts:77 ⏭️ Skipping broadcast (silent auth)
+silent-auth.service.ts:48 ✅ Auth state notified - user is authenticated
+header.component.ts:67 =======================================
+header.component.ts:68 🔐 SILENT AUTH RESULT: AUTHENTICATED
+header.component.ts:69    Setting isLoggedIn to: true
+header.component.ts:70 =======================================
+header.component.ts:75 ✅ User authenticated - loading profile...
+header.component.ts:133 =======================================
+header.component.ts:134 📥 LOADING USER PROFILE FOR HEADER
+header.component.ts:135    Method: Decode JWT (NO API CALL)
+header.component.ts:136    Timestamp: 2025-11-05T04:11:03.671Z
+header.component.ts:137 =======================================
+header.component.ts:140 🔍 Decoding JWT token...
+header.component.ts:157 ✅ SUCCESS: JWT decoded in 0.20ms
+header.component.ts:158 📦 Decoded user info from JWT:
+header.component.ts:159    userId: 21
+header.component.ts:160    username: ThanhNCT
+header.component.ts:161    role: GUEST
+header.component.ts:162    email: thanh.nguyen422005@gmail.com
+header.component.ts:165 🔍 Mapping to UserResponse format...
+header.component.ts:174 ✅ UserResponse mapped
+header.component.ts:177 🔍 Setting avatar URL...
+header.component.ts:179 ✅ Avatar URL set: http://localhost:8080/files/avatar_user_21.jpg
+header.component.ts:181 =======================================
+header.component.ts:182 ✅ HEADER PROFILE LOADED SUCCESSFULLY
+header.component.ts:183 👤 USER INFO:
+header.component.ts:184    id: 21
+header.component.ts:185    username: ThanhNCT
+header.component.ts:186    role: GUEST
+header.component.ts:187    avatarUrl: http://localhost:8080/files/avatar_user_21.jpg
+header.component.ts:188 =======================================
+header.component.ts:191 ✅ isLoadingAuth set to false - UI should update now
+header.component.ts:195 ✅ Change detection triggered manually
+detail-property.component.ts:131 🔵 Check favorite status response: {code: 200, message: 'Property is not in favorites', data: false}

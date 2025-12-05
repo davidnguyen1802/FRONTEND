@@ -1,0 +1,238 @@
+<div class="modal-overlay" (click)="onOverlayClick($event)">
+  <div class="modal-container" (click)="$event.stopPropagation()">
+    <!-- Modal Header -->
+    <div class="modal-header">
+      <h2 class="modal-title">Create New Promotion</h2>
+      <button class="close-button" (click)="onClose()" type="button">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <!-- Modal Body -->
+    <div class="modal-body">
+      <form (ngSubmit)="onSubmit()" #promotionForm="ngForm">
+        <!-- Error Message -->
+        <div *ngIf="errorMessage" class="error-banner">
+          <i class="fas fa-exclamation-circle"></i>
+          <span>{{ errorMessage }}</span>
+        </div>
+
+        <!-- Promotion Code -->
+        <div class="form-group">
+          <label for="code" class="form-label">Promotion Code *</label>
+          <input
+            type="text"
+            id="code"
+            name="code"
+            class="form-input"
+            [(ngModel)]="promotionData.code"
+            placeholder="e.g., SUMMER2025"
+            [class.error]="validationErrors['code']"
+            required
+          />
+          <span *ngIf="validationErrors['code']" class="error-text">
+            {{ validationErrors['code'] }}
+          </span>
+        </div>
+
+        <!-- Promotion Name -->
+        <div class="form-group">
+          <label for="name" class="form-label">Promotion Name *</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="form-input"
+            [(ngModel)]="promotionData.name"
+            placeholder="e.g., Summer Sale 2025"
+            [class.error]="validationErrors['name']"
+            required
+          />
+          <span *ngIf="validationErrors['name']" class="error-text">
+            {{ validationErrors['name'] }}
+          </span>
+        </div>
+
+        <!-- Description -->
+        <div class="form-group">
+          <label for="description" class="form-label">Description</label>
+          <textarea
+            id="description"
+            name="description"
+            class="form-textarea"
+            [(ngModel)]="promotionData.description"
+            placeholder="Promotion description"
+            rows="3"
+          ></textarea>
+        </div>
+
+        <!-- Discount Type and Value -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="discountType" class="form-label">Discount Type *</label>
+            <select
+              id="discountType"
+              name="discountType"
+              class="form-select"
+              [(ngModel)]="promotionData.discountType"
+              (change)="onDiscountTypeChange(promotionData.discountType)"
+              required
+            >
+              <option [value]="1">Percentage</option>
+              <option [value]="2">Fixed Amount</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="discountValue" class="form-label">
+              Discount Value * {{ promotionData.discountType === 1 ? '(%)' : '(VND)' }}
+            </label>
+            <input
+              type="number"
+              id="discountValue"
+              name="discountValue"
+              class="form-input"
+              [(ngModel)]="promotionData.discountValue"
+              placeholder="0"
+              [class.error]="validationErrors['discountValue']"
+              min="0"
+              [max]="promotionData.discountType === 1 ? 100 : null"
+              step="0.01"
+              required
+            />
+            <span *ngIf="validationErrors['discountValue']" class="error-text">
+              {{ validationErrors['discountValue'] }}
+            </span>
+          </div>
+        </div>
+
+        <!-- Min Purchase and Max Discount -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="minPurchaseLimit" class="form-label">
+              Min Purchase Limit (VND)
+            </label>
+            <input
+              type="number"
+              id="minPurchaseLimit"
+              name="minPurchaseLimit"
+              class="form-input"
+              [(ngModel)]="promotionData.minPurchaseLimit"
+              placeholder="0 (no minimum)"
+              min="0"
+              step="1000"
+            />
+          </div>
+
+          <div class="form-group" *ngIf="promotionData.discountType === 1">
+            <label for="maxDiscountAmount" class="form-label">
+              Max Discount Amount (VND)
+            </label>
+            <input
+              type="number"
+              id="maxDiscountAmount"
+              name="maxDiscountAmount"
+              class="form-input"
+              [(ngModel)]="promotionData.maxDiscountAmount"
+              placeholder="0 (no limit)"
+              min="0"
+              step="1000"
+            />
+          </div>
+        </div>
+
+        <!-- Start Date and Remaining Days -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="startDate" class="form-label">Start Date *</label>
+            <input
+              type="date"
+              id="startDate"
+              name="startDate"
+              class="form-input"
+              [(ngModel)]="promotionData.startDate"
+              [class.error]="validationErrors['startDate']"
+              required
+            />
+            <span *ngIf="validationErrors['startDate']" class="error-text">
+              {{ validationErrors['startDate'] }}
+            </span>
+          </div>
+
+          <div class="form-group">
+            <label for="remainingDays" class="form-label">Duration (Days) *</label>
+            <input
+              type="number"
+              id="remainingDays"
+              name="remainingDays"
+              class="form-input"
+              [(ngModel)]="promotionData.remainingDays"
+              placeholder="30"
+              [class.error]="validationErrors['remainingDays']"
+              min="1"
+              required
+            />
+            <span *ngIf="validationErrors['remainingDays']" class="error-text">
+              {{ validationErrors['remainingDays'] }}
+            </span>
+          </div>
+        </div>
+
+        <!-- Usage Limit -->
+        <div class="form-group">
+          <label for="usageLimit" class="form-label">
+            Usage Limit * <small>(-1 for unlimited)</small>
+          </label>
+          <input
+            type="number"
+            id="usageLimit"
+            name="usageLimit"
+            class="form-input"
+            [(ngModel)]="promotionData.usageLimit"
+            placeholder="0"
+            [class.error]="validationErrors['usageLimit']"
+            min="-1"
+            required
+          />
+          <span *ngIf="validationErrors['usageLimit']" class="error-text">
+            {{ validationErrors['usageLimit'] }}
+          </span>
+        </div>
+
+        <!-- Is Active -->
+        <div class="form-group checkbox-group">
+          <label class="checkbox-label">
+            <input
+              type="checkbox"
+              name="isActive"
+              [(ngModel)]="promotionData.isActive"
+              class="checkbox-input"
+            />
+            <span class="checkbox-text">Activate promotion immediately</span>
+          </label>
+        </div>
+
+        <!-- Modal Footer -->
+        <div class="modal-footer">
+          <button
+            type="button"
+            class="btn-cancel"
+            (click)="onClose()"
+            [disabled]="isSubmitting"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            class="btn-create"
+            [disabled]="isSubmitting"
+          >
+            <i class="fas fa-spinner fa-spin" *ngIf="isSubmitting"></i>
+            <span *ngIf="!isSubmitting">Create Promotion</span>
+            <span *ngIf="isSubmitting">Creating...</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

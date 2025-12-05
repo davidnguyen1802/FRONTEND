@@ -1,0 +1,265 @@
+<div class="admin-layout">
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="sidebar-header">
+      <h2 class="sidebar-title">Admin Panel</h2>
+      <p class="sidebar-subtitle">Hotel Booking System</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a class="nav-item" routerLink="/admin" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+        <i class="fas fa-home"></i>
+        <span>Tổng quan</span>
+      </a>
+      <a class="nav-item" routerLink="/admin/properties" routerLinkActive="active">
+        <i class="fas fa-building"></i>
+        <span>Properties</span>
+      </a>
+      <a class="nav-item" routerLink="/admin/users" routerLinkActive="active">
+        <i class="fas fa-users"></i>
+        <span>Users</span>
+      </a>
+      <a class="nav-item" routerLink="/admin/hosts" routerLinkActive="active">
+        <i class="fas fa-user-tie"></i>
+        <span>Hosts</span>
+      </a>
+      <a class="nav-item" routerLink="/admin/promotions" routerLinkActive="active">
+        <i class="fas fa-ticket-alt"></i>
+        <span>Promotions</span>
+      </a>
+      <a class="nav-item active" routerLink="/admin/assign-promotions" routerLinkActive="active">
+        <i class="fas fa-gift"></i>
+        <span>Assign Promotions</span>
+      </a>
+    </nav>
+
+    <button class="back-to-bookings-btn" (click)="goBackToBookings()">
+      <i class="fas fa-home"></i>
+      <span>Back to Bookings</span>
+    </button>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="admin-content">
+    <div class="assign-promotions-container">
+      <!-- Header -->
+      <div class="header-section">
+        <h2>Assign Promotions to Users</h2>
+        <p class="subtitle">Sort users and assign promotions in bulk</p>
+      </div>
+
+  <!-- Filter and Sort Controls -->
+  <div class="controls-section">
+    <!-- Status Filter -->
+    <div class="filter-group">
+      <label class="filter-label">
+        <i class="fas fa-filter"></i>
+        Filter by Status:
+      </label>
+      <div class="filter-buttons">
+        <button 
+          [class.active]="selectedStatusFilter === 'All'"
+          (click)="setStatusFilter('All')"
+          class="filter-btn all-btn">
+          All
+        </button>
+        <button 
+          [class.active]="selectedStatusFilter === 'Active'"
+          (click)="setStatusFilter('Active')"
+          class="filter-btn active-btn">
+          Active
+        </button>
+        <button 
+          [class.active]="selectedStatusFilter === 'Inactive'"
+          (click)="setStatusFilter('Inactive')"
+          class="filter-btn inactive-btn">
+          Inactive
+        </button>
+      </div>
+    </div>
+
+    <!-- Sort Options -->
+    <div class="sort-group">
+      <label class="sort-label">
+        <i class="fas fa-sort"></i>
+        Sort Users
+      </label>
+      <div class="sort-buttons">
+        <button 
+          [class.active]="selectedSortBy === 'promotions'"
+          (click)="setSortBy('promotions')"
+          class="sort-btn">
+          <i class="fas fa-tag"></i>
+          Số Promotions
+          <span class="sort-arrow" *ngIf="selectedSortBy === 'promotions'">
+            {{ getSortArrowIcon() }}
+          </span>
+        </button>
+        <button 
+          [class.active]="selectedSortBy === 'bookings'"
+          (click)="setSortBy('bookings')"
+          class="sort-btn">
+          <i class="fas fa-calendar-check"></i>
+          Số Bookings
+          <span class="sort-arrow" *ngIf="selectedSortBy === 'bookings'">
+            {{ getSortArrowIcon() }}
+          </span>
+        </button>
+        <button 
+          [class.active]="selectedSortBy === 'totalSpent'"
+          (click)="setSortBy('totalSpent')"
+          class="sort-btn">
+          <i class="fas fa-chart-line"></i>
+          Tổng Chi Tiêu
+          <span class="sort-arrow" *ngIf="selectedSortBy === 'totalSpent'">
+            {{ getSortArrowIcon() }}
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Results Info -->
+    <div class="results-info">
+      <span>Showing: {{ users.length }} users sorted by 
+        <strong>{{ selectedSortBy === 'promotions' ? 'Promotions' : 
+                   selectedSortBy === 'bookings' ? 'Bookings' : 'Tổng Chi Tiêu' }}</strong>
+        ({{ sortDirection === 'asc' ? 'Low to High' : 'High to Low' }})
+      </span>
+    </div>
+  </div>
+
+  <!-- Promotion Selection Section -->
+  <div class="promotion-selection-section">
+    <h3>Select Promotion to Assign</h3>
+    <div class="promotion-selection-controls">
+      <select 
+        [(ngModel)]="selectedPromotionCode" 
+        class="promotion-dropdown"
+        [disabled]="availablePromotions.length === 0">
+        <option value="">Choose a promotion...</option>
+        <option *ngFor="let promo of availablePromotions" [value]="promo.code">
+          {{ promo.code }} - {{ promo.name }}
+        </option>
+      </select>
+
+      <div class="action-buttons">
+        <button 
+          class="btn-select-all"
+          (click)="selectAllUsers()"
+          [disabled]="users.length === 0">
+          Select All
+        </button>
+        <button 
+          class="btn-random"
+          (click)="selectRandomUsers()"
+          [disabled]="users.length === 0 || isRandomSelecting">
+          <i class="fas fa-dice"></i>
+          Random 10 người may mắn
+        </button>
+        <button 
+          class="btn-assign"
+          (click)="assignPromotion()"
+          [disabled]="selectedUserIds.size === 0 || !selectedPromotionCode">
+          <i class="fas fa-gift"></i>
+          Assign to {{ selectedUserIds.size }} user(s)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading Indicator -->
+  <div class="loading-container" *ngIf="isLoading">
+    <div class="spinner"></div>
+    <p>Loading users...</p>
+  </div>
+
+  <!-- Users Grid -->
+  <div class="users-grid" *ngIf="!isLoading">
+    <div 
+      *ngFor="let user of users"
+      class="user-card"
+      [class.selected]="isUserSelected(user.userId)"
+      (click)="toggleUserSelection(user.userId)">
+      
+      <!-- Selection Indicator -->
+      <div class="selection-indicator" *ngIf="isUserSelected(user.userId)">
+        <i class="fas fa-check-circle"></i>
+      </div>
+
+      <!-- User Info -->
+      <div class="user-header">
+        <h4 class="user-name">{{ user.fullName }}</h4>
+        <span class="user-email">{{ user.email }}</span>
+      </div>
+
+      <!-- Stats -->
+      <div class="user-stats">
+        <div class="stat-item">
+          <i class="fas fa-tag"></i>
+          <span class="stat-label">Promotions</span>
+          <span class="stat-value">{{ user.promotionsCount }}</span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-calendar-check"></i>
+          <span class="stat-label">Bookings</span>
+          <span class="stat-value">{{ user.bookingsCount }}</span>
+        </div>
+        <div class="stat-item">
+          <i class="fas fa-chart-line"></i>
+          <span class="stat-label">Spent</span>
+          <span class="stat-value">{{ formatCurrency(user.totalSpent) }}</span>
+        </div>
+      </div>
+
+      <!-- Status Badge -->
+      <div class="user-status">
+        <span class="status-badge" [ngClass]="getStatusClass(user.status)">
+          {{ user.status }}
+        </span>
+      </div>
+
+      <!-- Current Promotions -->
+      <div class="current-promotions" *ngIf="user.currentPromotions.length > 0">
+        <label>Current Promotions:</label>
+        <div class="promotion-tags">
+          <span 
+            *ngFor="let code of user.currentPromotions" 
+            class="promotion-tag">
+            {{ code }}
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Empty State -->
+  <div class="empty-state" *ngIf="!isLoading && users.length === 0">
+    <i class="fas fa-users-slash"></i>
+    <p>No users found matching the current filter</p>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination" *ngIf="!isLoading && totalPages > 1">
+    <button 
+      class="page-btn"
+      [disabled]="currentPage === 0"
+      (click)="goToPage(currentPage - 1)">
+      <i class="fas fa-chevron-left"></i>
+      Previous
+    </button>
+    
+    <span class="page-info">
+      Page {{ currentPage + 1 }} of {{ totalPages }}
+    </span>
+    
+    <button 
+      class="page-btn"
+      [disabled]="currentPage >= totalPages - 1"
+      (click)="goToPage(currentPage + 1)">
+      Next
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+    </div>
+  </main>
+</div>

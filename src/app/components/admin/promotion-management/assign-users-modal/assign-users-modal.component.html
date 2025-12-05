@@ -1,0 +1,100 @@
+<div class="modal-overlay" (click)="close()">
+  <div class="modal-container" (click)="$event.stopPropagation()">
+    <!-- Modal Header -->
+    <div class="modal-header">
+      <div>
+        <h2>Assign Users to Promotion</h2>
+        <p class="promotion-name">Promotion: <strong>{{ promotion.code }}</strong></p>
+      </div>
+      <button class="close-btn" (click)="close()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-section">
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input 
+          type="text" 
+          placeholder="Search users by name or email..."
+          [(ngModel)]="searchTerm"
+          (input)="filterUsers()"
+        />
+      </div>
+      <div class="action-buttons">
+        <button class="btn-select-all" (click)="selectAll()" [disabled]="isLoading">
+          Select All
+        </button>
+        <button class="btn-clear" (click)="clearSelection()" [disabled]="selectedUserIds.size === 0">
+          Clear ({{ selectedUserIds.size }})
+        </button>
+      </div>
+    </div>
+
+    <!-- Users List -->
+    <div class="users-list-container">
+      <!-- Loading -->
+      <div class="loading" *ngIf="isLoading">
+        <div class="spinner"></div>
+        <p>Loading users...</p>
+      </div>
+
+      <!-- Users -->
+      <div class="users-list" *ngIf="!isLoading">
+        <div 
+          *ngFor="let user of filteredUsers"
+          class="user-item"
+          [class.selected]="isUserSelected(user.userId)"
+          [class.has-promotion]="userHasPromotion(user)"
+          (click)="toggleUserSelection(user.userId)">
+          
+          <!-- Checkbox -->
+          <div class="checkbox">
+            <i class="fas fa-check-circle" *ngIf="isUserSelected(user.userId)"></i>
+            <i class="far fa-circle" *ngIf="!isUserSelected(user.userId)"></i>
+          </div>
+
+          <!-- User Info -->
+          <div class="user-info">
+            <div class="user-name">{{ user.fullName }}</div>
+            <div class="user-email">{{ user.email }}</div>
+          </div>
+
+          <!-- Already Has Badge -->
+          <div class="already-has-badge" *ngIf="userHasPromotion(user)">
+            <i class="fas fa-check"></i>
+            Already has
+          </div>
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" *ngIf="filteredUsers.length === 0">
+          <i class="fas fa-users-slash"></i>
+          <p *ngIf="searchTerm">No users found matching "{{ searchTerm }}"</p>
+          <p *ngIf="!searchTerm">No active users available</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="modal-footer">
+      <div class="selected-info">
+        Selected: <strong>{{ selectedUserIds.size }}</strong> user(s)
+      </div>
+      <div class="footer-buttons">
+        <button class="btn-cancel" (click)="close()" [disabled]="isAssigning">
+          Cancel
+        </button>
+        <button 
+          class="btn-assign" 
+          (click)="assignPromotion()"
+          [disabled]="selectedUserIds.size === 0 || isAssigning">
+          <i class="fas fa-spinner fa-spin" *ngIf="isAssigning"></i>
+          <i class="fas fa-gift" *ngIf="!isAssigning"></i>
+          {{ isAssigning ? 'Assigning...' : 'Assign Promotion' }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
